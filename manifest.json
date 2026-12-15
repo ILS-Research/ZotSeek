@@ -1,9 +1,9 @@
 {
   "manifest_version": 2,
-  "name": "ZotSeek (ILS-Fassung) | AI-Powered Semantic Search & MCP Server",
+  "name": "ZotSeekILS | AI-Powered Semantic Search & MCP Server",
   "version": "1.22.9",
-  "description": "ILS-Fassung (fork) of ZotSeek by José Fernandes: can also use explicitly allowed remote inference servers and SeekBook. Not supported by the ZotSeek authors – please report problems to the ILS, not upstream. AI-powered semantic search for your Zotero library, with a built-in MCP server for AI agents. Find similar papers by meaning, not just keywords.",
-  "author": "José Fernandes",
+  "description": "ZotSeekILS: the ILS fork of ZotSeek by José Fernandes (MIT). Adds explicitly allowed remote inference servers, SeekBook book passages and an embedding API for other plugins. Not supported by the ZotSeek authors – please report problems to the ILS. AI-powered semantic search for your Zotero library, with a built-in MCP server for AI agents.",
+  "author": "ILS – Research Institute for Regional and Urban Development (fork of ZotSeek by José Fernandes)",
   "homepage_url": "https://github.com/ILS-Research/ZotSeek",
   "icons": {
     "48": "content/icons/favicon@0.5x.png",

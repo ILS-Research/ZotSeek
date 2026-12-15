@@ -2514,7 +2514,7 @@ class ZotSeekPlugin {
   /**
    * Show alert dialog using proper Zotero/Mozilla prompt service
    */
-  private showAlert(message: string, title = 'ZotSeek'): void {
+  private showAlert(message: string, title = 'ZotSeekILS'): void {
     const Z = getZotero();
     const win = Z?.getMainWindow();
     if (!win) return;

@@ -5,7 +5,7 @@
 ## Context menu items
 
 zotseek-menu-findSimilar = 查找相似文献
-zotseek-menu-submenu = ZotSeek
+zotseek-menu-submenu = ZotSeekILS
 zotseek-menu-openZotSeek = 搜索文献库...
 zotseek-menu-indexSelected = 索引选中项
 zotseek-menu-indexCollection = 索引当前合集
@@ -16,12 +16,12 @@ zotseek-menu-findRelated = 查找相关文献
 
 ## Toolbar
 
-zotseek-toolbar-openZotSeek = 打开 ZotSeek
+zotseek-toolbar-openZotSeek = 打开 ZotSeekILS
 zotseek-toolbar-findSimilar = 查找相似文献
 
 ## Preference pane
 
-zotseek-pref-title = ZotSeek (ILS-Fassung)
+zotseek-pref-title = ZotSeekILS
 zotseek-pref-indexStatistics = 索引统计
 zotseek-pref-papersIndexed = 已索引文献
 zotseek-pref-totalChunks = 总分块数
@@ -53,10 +53,10 @@ zotseek-pref-fullSpeed = 彻底 • 每页1-2个分块
 zotseek-pref-fullDesc = 索引完整PDF内容及页码。可查找特定段落。
 zotseek-pref-indexNotes =
     .label = 同时索引子笔记
-zotseek-pref-indexNotesDesc = 除上方模式外，还会索引条目所附笔记的文本。仅对此后索引的条目生效；如需为已索引的条目加入笔记，请使用条目右键菜单 ZotSeek 子菜单中的“为已索引项目添加笔记文本”。关闭后不再索引新的笔记文本，但已在索引中的笔记文本不会被移除。
+zotseek-pref-indexNotesDesc = 除上方模式外，还会索引条目所附笔记的文本。仅对此后索引的条目生效；如需为已索引的条目加入笔记，请使用条目右键菜单 ZotSeekILS 子菜单中的“为已索引项目添加笔记文本”。关闭后不再索引新的笔记文本，但已在索引中的笔记文本不会被移除。
 zotseek-pref-pluginEmbedding = Other plugins
 zotseek-pref-pluginEmbeddingLabel =
-    .label = Let other plugins use ZotSeek's embedding models (e.g. SeekBook without a server)
+    .label = Let other plugins use ZotSeekILS's embedding models (e.g. SeekBook without a server)
 zotseek-pref-pluginEmbeddingDesc = Other installed Zotero plugins may then turn text into vectors with the active model. They see the model's name and the vectors, not your library or index.
 zotseek-pref-mcpServer = AI 智能体访问
 zotseek-pref-mcpServerLabel =
@@ -94,7 +94,7 @@ zotseek-pref-excludeBooks =
 zotseek-pref-excludeBooksDesc = 书籍缺乏论文结构且太长，不适合索引。
 zotseek-pref-includeSeekBook =
     .label = 包含 SeekBook 的书籍结果
-zotseek-pref-includeSeekBookDesc = SeekBook 为书籍维护独立的全文索引，其段落按排名合并到 ZotSeek 的结果中。
+zotseek-pref-includeSeekBookDesc = SeekBook 为书籍维护独立的全文索引，其段落按排名合并到 ZotSeekILS 的结果中。
 zotseek-seekbook-empty = 已安装 SeekBook，但尚无已索引的书籍。
 zotseek-seekbook-ready = SeekBook：已索引 { $count } 本书。
 zotseek-pref-excludeTag = 排除标签
@@ -183,7 +183,7 @@ zotseek-search-bySection = 按章节
 zotseek-search-byLocation = 按位置（精确页码和段落）
 zotseek-search-settings =
     .label = ⚙ 设置
-    .tooltiptext = 打开 ZotSeek 设置
+    .tooltiptext = 打开 ZotSeekILS 设置
 zotseek-search-openSelected =
     .label = 打开选中项
 zotseek-search-close =
@@ -260,9 +260,9 @@ zotseek-similar-searchFailed = 搜索失败：{ $error }
 
 ## Indexing progress
 
-zotseek-indexing-title = ZotSeek 索引
-zotseek-indexing-clearTitle = 正在清除 ZotSeek 索引
-zotseek-indexing-clearConfirmTitle = 清除 ZotSeek 索引
+zotseek-indexing-title = ZotSeekILS 索引
+zotseek-indexing-clearTitle = 正在清除 ZotSeekILS 索引
+zotseek-indexing-clearConfirmTitle = 清除 ZotSeekILS 索引
 zotseek-indexing-clearConfirmMsg = 这将删除所有存储的嵌入向量。您需要重新索引文献库。
 
     继续？
@@ -272,14 +272,14 @@ zotseek-indexing-clearedSuccess = 索引已成功清除！
 zotseek-indexing-clearedMsg = 索引已成功清除。
 
     您现在可以重新索引文献库。
-zotseek-indexing-rebuildTitle = 重建 ZotSeek 索引
-zotseek-indexing-rebuildConfirmTitle = 重建 ZotSeek 索引
+zotseek-indexing-rebuildTitle = 重建 ZotSeekILS 索引
+zotseek-indexing-rebuildConfirmTitle = 重建 ZotSeekILS 索引
 zotseek-indexing-rebuildConfirmMsg = 这将删除所有存储的嵌入向量并使用当前设置重建索引。
 
     根据文献库大小，这可能需要几分钟。
 
     继续？
-zotseek-indexing-rebuildingTitle = 正在重建 ZotSeek 索引
+zotseek-indexing-rebuildingTitle = 正在重建 ZotSeekILS 索引
 zotseek-indexing-clearingExisting = 正在清除现有索引...
 zotseek-indexing-existingCleared = ✓ 现有索引已清除
 zotseek-indexing-loading = 加载中...
@@ -290,13 +290,13 @@ zotseek-indexing-selectCollection = 请先选择一个合集。
     （在左侧边栏中点击一个合集）
 zotseek-indexing-emptyCollection = 合集"{ $name }"没有可索引的条目。
 zotseek-indexing-emptyCollections = 选定的 { $count } 个合集没有可索引的条目。
-zotseek-indexing-updateTitle = ZotSeek - 更新文献库索引
+zotseek-indexing-updateTitle = ZotSeekILS - 更新文献库索引
 zotseek-indexing-updateConfirmMsg = 这将为{ $scope }中未索引的条目建立语义搜索索引。
 zotseek-indexing-scopeUser = 您的个人文献库
 zotseek-indexing-scopeAll = 您的所有文献库（个人 + 群组）
 
 # 启动时检测到先前中断的索引任务时显示的恢复提示。
-zotseek-resume-title = ZotSeek - 恢复索引
+zotseek-resume-title = ZotSeekILS - 恢复索引
 zotseek-resume-message = 上一次索引被中断。{ $scope }中仍有 { $count } 个条目待处理。现在恢复？
 zotseek-resume-scopeLibrary = 您的所有文献库
 zotseek-resume-scopeUserLibrary = 您的个人文献库
@@ -308,10 +308,10 @@ zotseek-resume-scopeNotes = 已索引且含笔记的条目
 # “更新文献库索引”会跳过这些条目，因此若不使用此功能，该偏好设置只会对开启之后才索引的条目生效。
 zotseek-notesBackfill-disabled = “同时索引子笔记”已关闭，没有可加入的笔记文本。
 
-    请先在“设置 → ZotSeek”中开启，然后再运行一次。
+    请先在“设置 → ZotSeekILS”中开启，然后再运行一次。
 zotseek-notesBackfill-scanning = 正在查找已索引且含笔记的条目...
 zotseek-notesBackfill-none = 没有已索引的条目需要加入笔记。尚未索引的条目会在“更新文献库索引”时一并索引其笔记。
-zotseek-notesBackfill-title = ZotSeek - 为已索引项目添加笔记文本
+zotseek-notesBackfill-title = ZotSeekILS - 为已索引项目添加笔记文本
 zotseek-notesBackfill-confirmMsg = 有 { $count } 个已索引的条目，其笔记尚未进入索引。
 
     将索引这些笔记并复用条目其余内容，因此比完整重新索引快得多。但仍需重新读取每个条目的 PDF，请预留几分钟。
@@ -351,7 +351,7 @@ zotseek-indexing-completeTruncated = ⚠ 部分内容：{ $count } 个条目达�
 zotseek-indexing-completeSuccess = 索引已成功完成！
 zotseek-indexing-cancelled = 索引已取消
 zotseek-indexing-failed = 索引失败：{ $error }
-zotseek-indexing-progressTitle = ZotSeek
+zotseek-indexing-progressTitle = ZotSeekILS
 zotseek-indexing-progressItem = 正在索引：{ $title }
 zotseek-indexing-progressLoadingModel = 正在加载模型...
 zotseek-indexing-allExcluded = 所有条目均已按标签排除

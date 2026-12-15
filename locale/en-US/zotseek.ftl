@@ -5,7 +5,7 @@
 ## Context menu items
 
 zotseek-menu-findSimilar = Find Similar Documents
-zotseek-menu-submenu = ZotSeek
+zotseek-menu-submenu = ZotSeekILS
 zotseek-menu-openZotSeek = Search Library...
 zotseek-menu-indexSelected = Index Selected Items
 zotseek-menu-indexCollection = Index Current Collection
@@ -16,12 +16,12 @@ zotseek-menu-findRelated = Find Related Documents
 
 ## Toolbar
 
-zotseek-toolbar-openZotSeek = Open ZotSeek
+zotseek-toolbar-openZotSeek = Open ZotSeekILS
 zotseek-toolbar-findSimilar = Find Similar Documents
 
 ## Preference pane
 
-zotseek-pref-title = ZotSeek (ILS-Fassung)
+zotseek-pref-title = ZotSeekILS
 zotseek-pref-indexStatistics = Index Statistics
 zotseek-pref-papersIndexed = Papers Indexed
 zotseek-pref-totalChunks = Total Chunks
@@ -53,10 +53,10 @@ zotseek-pref-fullSpeed = Thorough • ~1-2 chunks per page
 zotseek-pref-fullDesc = Indexes full PDF content with page numbers. Finds specific passages.
 zotseek-pref-indexNotes =
     .label = Also index child notes
-zotseek-pref-indexNotesDesc = Indexes the text of notes attached to an item, in addition to the mode above. It applies to items indexed from now on; to add notes to items that are already indexed, use "Add Note Text to Existing Items" in the ZotSeek submenu of the item context menu. Turning it back off stops new note text from being indexed, but does not remove note text that is already in the index.
+zotseek-pref-indexNotesDesc = Indexes the text of notes attached to an item, in addition to the mode above. It applies to items indexed from now on; to add notes to items that are already indexed, use "Add Note Text to Existing Items" in the ZotSeekILS submenu of the item context menu. Turning it back off stops new note text from being indexed, but does not remove note text that is already in the index.
 zotseek-pref-pluginEmbedding = Other plugins
 zotseek-pref-pluginEmbeddingLabel =
-    .label = Let other plugins use ZotSeek's embedding models (e.g. SeekBook without a server)
+    .label = Let other plugins use ZotSeekILS's embedding models (e.g. SeekBook without a server)
 zotseek-pref-pluginEmbeddingDesc = Other installed Zotero plugins may then turn text into vectors with the active model. They see the model's name and the vectors, not your library or index.
 zotseek-pref-mcpServer = AI Agent Access
 zotseek-pref-mcpServerLabel =
@@ -94,7 +94,7 @@ zotseek-pref-excludeBooks =
 zotseek-pref-excludeBooksDesc = Books lack paper sections and are too long to index well.
 zotseek-pref-includeSeekBook =
     .label = Include book results from SeekBook
-zotseek-pref-includeSeekBookDesc = SeekBook keeps its own full-text index of books; its passages are merged into ZotSeek's results by rank. Tip: keep "Exclude books" on so books are not indexed twice.
+zotseek-pref-includeSeekBookDesc = SeekBook keeps its own full-text index of books; its passages are merged into ZotSeekILS's results by rank. Tip: keep "Exclude books" on so books are not indexed twice.
 zotseek-seekbook-empty = SeekBook is installed but has no indexed books yet.
 zotseek-seekbook-ready = SeekBook: { $count } books indexed.
 zotseek-pref-excludeTag = Exclude tag
@@ -183,7 +183,7 @@ zotseek-search-bySection = By Section
 zotseek-search-byLocation = By Location (exact page & paragraph)
 zotseek-search-settings =
     .label = ⚙ Settings
-    .tooltiptext = Open ZotSeek preferences
+    .tooltiptext = Open ZotSeekILS preferences
 zotseek-search-openSelected =
     .label = Open Selected
 zotseek-search-close =
@@ -260,9 +260,9 @@ zotseek-similar-searchFailed = Search failed: { $error }
 
 ## Indexing progress
 
-zotseek-indexing-title = ZotSeek Indexing
-zotseek-indexing-clearTitle = Clearing ZotSeek Index
-zotseek-indexing-clearConfirmTitle = Clear ZotSeek Index
+zotseek-indexing-title = ZotSeekILS Indexing
+zotseek-indexing-clearTitle = Clearing ZotSeekILS Index
+zotseek-indexing-clearConfirmTitle = Clear ZotSeekILS Index
 zotseek-indexing-clearConfirmMsg = This will delete all stored embeddings. You will need to re-index your library.
 
     Continue?
@@ -272,14 +272,14 @@ zotseek-indexing-clearedSuccess = Index cleared successfully!
 zotseek-indexing-clearedMsg = Index cleared successfully.
 
     You can now re-index your library.
-zotseek-indexing-rebuildTitle = Rebuild ZotSeek Index
-zotseek-indexing-rebuildConfirmTitle = Rebuild ZotSeek Index
+zotseek-indexing-rebuildTitle = Rebuild ZotSeekILS Index
+zotseek-indexing-rebuildConfirmTitle = Rebuild ZotSeekILS Index
 zotseek-indexing-rebuildConfirmMsg = This will delete all stored embeddings and rebuild the index with your current settings.
 
     This may take several minutes depending on library size.
 
     Continue?
-zotseek-indexing-rebuildingTitle = Rebuilding ZotSeek Index
+zotseek-indexing-rebuildingTitle = Rebuilding ZotSeekILS Index
 zotseek-indexing-clearingExisting = Clearing existing index...
 zotseek-indexing-existingCleared = ✓ Existing index cleared
 zotseek-indexing-loading = Loading...
@@ -290,13 +290,13 @@ zotseek-indexing-selectCollection = Please select a collection first.
     (Click on a collection in the left sidebar)
 zotseek-indexing-emptyCollection = Collection "{ $name }" has no items to index.
 zotseek-indexing-emptyCollections = The { $count } selected collections have no items to index.
-zotseek-indexing-updateTitle = ZotSeek - Update Library Index
+zotseek-indexing-updateTitle = ZotSeekILS - Update Library Index
 zotseek-indexing-updateConfirmMsg = This will index all unindexed items in { $scope } for semantic search.
 zotseek-indexing-scopeUser = your personal library
 zotseek-indexing-scopeAll = all your libraries (personal + groups)
 
 # Auto-resume prompt shown at startup when a previous bulk-index run was interrupted.
-zotseek-resume-title = ZotSeek - Resume Indexing
+zotseek-resume-title = ZotSeekILS - Resume Indexing
 zotseek-resume-message = A previous indexing run was interrupted. { $count } item(s) in { $scope } are still pending. Resume now?
 zotseek-resume-scopeLibrary = your libraries
 zotseek-resume-scopeUserLibrary = your personal library
@@ -309,10 +309,10 @@ zotseek-resume-scopeNotes = indexed items that have notes
 # preference only ever applies to items indexed after it was switched on.
 zotseek-notesBackfill-disabled = "Also index child notes" is turned off, so there is no note text to add.
 
-    Turn it on in Settings → ZotSeek first, then run this again.
+    Turn it on in Settings → ZotSeekILS first, then run this again.
 zotseek-notesBackfill-scanning = Looking for indexed items that have notes...
 zotseek-notesBackfill-none = No indexed items have notes to add. Items that are not indexed yet already pick up their notes through Update Library Index.
-zotseek-notesBackfill-title = ZotSeek - Add Note Text to Existing Items
+zotseek-notesBackfill-title = ZotSeekILS - Add Note Text to Existing Items
 zotseek-notesBackfill-confirmMsg = { $count } indexed item(s) have notes that are not in the index yet.
 
     Their notes will be indexed and the rest of their content is reused, so this is much faster than a full re-index. Each item's PDF is still read again, so allow several minutes.
@@ -352,7 +352,7 @@ zotseek-indexing-completeTruncated = ⚠ Partial content: { $count } item(s) hit
 zotseek-indexing-completeSuccess = Indexing completed successfully!
 zotseek-indexing-cancelled = Indexing cancelled
 zotseek-indexing-failed = Indexing failed: { $error }
-zotseek-indexing-progressTitle = ZotSeek
+zotseek-indexing-progressTitle = ZotSeekILS
 zotseek-indexing-progressItem = Indexing: { $title }
 zotseek-indexing-progressLoadingModel = Loading model...
 zotseek-indexing-allExcluded = All items excluded by tag

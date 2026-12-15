@@ -900,7 +900,7 @@ class PreferencesManager {
 
       const confirmed = Services.prompt.confirm(
         this.window,
-        'ZotSeek',
+        'ZotSeekILS',
         'This will permanently delete embeddings for items not found in your current Zotero library. Continue?'
       );
       if (!confirmed) return;

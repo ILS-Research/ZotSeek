@@ -76,7 +76,7 @@ export class ItemTreeIndexColumn {
     try {
       const registered = await itm.registerColumns({
         dataKey: COLUMN_DATA_KEY,
-        label: 'ZotSeek',
+        label: 'ZotSeekILS',
         pluginID: 'zotseek@zotero.org',
         dataProvider: (item: any, _dataKey: string) => this.getCellText(item),
         zoteroPersist: ['width', 'hidden', 'sortDirection'],

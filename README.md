@@ -1,4 +1,33 @@
-# ZotSeek | AI-Powered Semantic Search & MCP Server for Zotero
+# ZotSeekILS | AI-Powered Semantic Search & MCP Server for Zotero
+
+## About this fork
+
+**ZotSeekILS is a fork of [ZotSeek](https://github.com/introfini/ZotSeek) by José Fernandes**, maintained by the
+ILS – Research Institute for Regional and Urban Development. All credit for ZotSeek goes to its author; the code is MIT
+licensed (see [LICENSE](LICENSE)).
+
+**It departs from ZotSeek's design on purpose.** ZotSeek is built to stay on your own machine: models run locally and
+an inference server may only be `localhost`. Its authors want to keep it that way, which is why the changes below are
+not part of ZotSeek and ZotSeekILS is a separate plugin with its own name and add-on ID. ZotSeekILS adds:
+
+- **Explicitly allowed remote inference servers** (e.g. a GPU server in your institute's network). If you allow one,
+  the text of your papers is sent to that server for embedding – the "100% local" promise below then no longer holds.
+  Without an allowed host, ZotSeekILS behaves like ZotSeek.
+- **Book passages from [SeekBook](https://github.com/ILS-Research/seekbook-zotero)** merged into the search results
+  (off by default).
+- **An embedding API for other plugins** (`embeddingModel()`, `embed()`; off by default), see [docs/API.md](docs/API.md).
+- Indexing defaults for the ILS: automatic indexing on, for the whole library.
+
+**Support:** ZotSeekILS is not supported by the ZotSeek authors. Please report problems to
+[ILS-Research/ZotSeek](https://github.com/ILS-Research/ZotSeek), never upstream.
+
+**Compatibility:** ZotSeekILS does not run next to the original ZotSeek (it stays inactive and says so). Internal names
+are unchanged – `Zotero.ZotSeek`, the `/zotseek/…` REST and MCP endpoints, `zotseek.*` settings, `zotseek.sqlite` – so
+tools written for ZotSeek work with both, and an existing ZotSeek index is reused.
+
+The rest of this README is upstream's and calls the plugin "ZotSeek".
+
+---
 
 Find similar papers by **meaning**, not just keywords. 100% local, no data leaves your machine. Now with a built-in **MCP server** for AI agents.
 
