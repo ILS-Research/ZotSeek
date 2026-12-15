@@ -62,6 +62,9 @@ function copyStaticFiles() {
     console.log('Copied prefs.js');
   }
 
+  // The MIT license asks for its notice in every copy, so ship it in the XPI
+  fs.copyFileSync(path.resolve(__dirname, '../LICENSE'), path.resolve(buildDir, 'LICENSE'));
+
   // Copy WASM files from Transformers.js for ONNX Runtime
   const wasmSrcDir = path.resolve(__dirname, '../content/wasm');
   const wasmDestDir = path.resolve(buildDir, 'content/wasm');
