@@ -4,6 +4,7 @@
  * Also adds a button to the Reader window toolbar
  */
 
+import { pluginID } from '../plugin-id';
 import { Logger } from '../utils/logger';
 import { getString } from '../utils/locale';
 import { itemTitle } from '../utils/item-metadata';
@@ -14,8 +15,6 @@ declare const Zotero: any;
 declare const document: any;
 declare const Components: any;
 
-// Plugin ID for event listener registration
-const PLUGIN_ID = 'zotseek@zotero.org';
 
 export class ToolbarButton {
   private logger: Logger;
@@ -177,7 +176,7 @@ export class ToolbarButton {
 
       this.menuRegistrationId = Zotero.MenuManager.registerMenu({
         menuID: 'zotseek-menuTools',
-        pluginID: 'zotseek@zotero.org',
+        pluginID: pluginID(),
         target: 'main/menubar/tools',
         menus: [
           {
@@ -232,7 +231,7 @@ export class ToolbarButton {
       Zotero.Reader.registerEventListener(
         'renderToolbar',
         (event: any) => this.readerToolbarCallback(event),
-        PLUGIN_ID
+        pluginID()
       );
 
       // Add button to any already-open readers
@@ -277,7 +276,7 @@ export class ToolbarButton {
       Zotero.Reader.registerEventListener(
         'createViewContextMenu',
         (event: any) => this.readerContextMenuCallback(event),
-        PLUGIN_ID
+        pluginID()
       );
 
       this.logger.info('Reader context menu registered');

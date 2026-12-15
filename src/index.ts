@@ -12,6 +12,7 @@ declare const Components: any;
 declare const Services: any;  // Zotero 8 global Services object
 
 // Import core modules
+import { pluginID, setPluginID } from './plugin-id';
 import { PaperEmbedding, getVectorStore, IVectorStore } from './core/storage-factory';
 import { embeddingPipeline, EmbeddingProgress } from './core/embedding-pipeline';
 import { searchEngine, SearchResult } from './core/search-engine';
@@ -466,6 +467,7 @@ class ZotSeekPlugin {
 
   setInfo(info: PluginInfo): void {
     this.info = info;
+    setPluginID(info.id);
     this.logger.info(`Plugin version: ${info.version}`);
   }
 
@@ -1223,7 +1225,7 @@ class ZotSeekPlugin {
 
     try {
       Z.PreferencePanes.register({
-        pluginID: this.info?.id || 'zotseek@zotero.org',
+        pluginID: pluginID(),
         src: `${this.info?.rootURI || 'chrome://zotseek/'}content/preferences.xhtml`,
         label: getString('pref-title'),
         image: `${this.info?.rootURI || 'chrome://zotseek/'}content/icons/favicon.png`,

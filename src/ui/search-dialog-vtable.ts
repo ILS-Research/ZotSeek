@@ -6,6 +6,7 @@
  */
 
 import { SearchResultsTable } from './results-table';
+import { pluginID } from '../plugin-id';
 import type { ExternalResultFields } from '../core/external-providers';
 import { SearchEngine, searchEngine, SearchResult } from '../core/search-engine';
 import { HybridSearchEngine, HybridSearchResult, SearchMode } from '../core/hybrid-search';
@@ -1620,7 +1621,7 @@ export class ZotSeekDialogVTable {
         // After preferences window opens, navigate to ZotSeek pane
         prefsWin.addEventListener('load', () => {
           setTimeout(() => {
-            const zotseekPane = prefsWin.document.querySelector('richlistitem[value$="zotseek@zotero.org"]') as HTMLElement;
+            const zotseekPane = prefsWin.document.querySelector(`richlistitem[value$="${pluginID()}"]`) as HTMLElement;
             if (zotseekPane) {
               zotseekPane.click();
             }

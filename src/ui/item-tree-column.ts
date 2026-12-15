@@ -17,6 +17,7 @@ import { Logger } from '../utils/logger';
 import { IVectorStore, ItemIndexStatus } from '../core/storage-factory';
 import { identityFromItem, StableIdentity } from '../core/identity-resolver';
 import { itemsViewsOf } from './per-window-ui';
+import { pluginID } from '../plugin-id';
 
 declare const Zotero: any;
 
@@ -77,7 +78,7 @@ export class ItemTreeIndexColumn {
       const registered = await itm.registerColumns({
         dataKey: COLUMN_DATA_KEY,
         label: 'ZotSeekILS',
-        pluginID: 'zotseek@zotero.org',
+        pluginID: pluginID(),
         dataProvider: (item: any, _dataKey: string) => this.getCellText(item),
         zoteroPersist: ['width', 'hidden', 'sortDirection'],
         // Zotero 9 expects width as a string (e.g. "40"), not a number.
